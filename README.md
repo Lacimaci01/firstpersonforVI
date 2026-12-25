@@ -3,6 +3,7 @@
 A VISE Luau script for GTA VI 1.0.2.1, single-player only. The camera sits at the character's eyes and follows the animated head bone, while the mouse keeps full control of where you look.
 
 Written against VISE 0.9.10. No native code is needed.
+
 **WARNING**: This mod has only been tested on Larp More Better with NVIDIA RTX 5060 Ti GPU, on seperate runtimes the installation process and compatibility might be different
 
 ## Install
