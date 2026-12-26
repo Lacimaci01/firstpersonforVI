@@ -4,7 +4,7 @@ A VISE Luau script for GTA VI 1.0.2.1, single-player only. The camera sits at th
 
 Written against VISE 0.9.10. No native code is needed. Also works on new VISE versions
 
-## WARNING: This mod has only been tested on Larp More Better with NVIDIA RTX 5060 Ti GPU, on seperate runtimes the installation process and compatibility might be different
+## WARNING: This mod has only been tested on Larp More Better with NVIDIA RTX 5060 Ti GPU, on seperate runtimes, or GPUs the installation process and compatibility might be different
 
 ## Install
 
